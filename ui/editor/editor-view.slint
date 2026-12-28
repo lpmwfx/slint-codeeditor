@@ -27,7 +27,10 @@ export component EditorView inherits Rectangle {
 
             // Scroll in sync with flickable
             VerticalLayout {
-                y: -flickable.viewport-y;
+                y: flickable.viewport-y;
+                height: root.total-lines * EditorTheme.line-height;
+                padding: 0px;
+                spacing: 0px;
 
                 for line[i] in root.lines : LineNumber {
                     number:     line.line-number;

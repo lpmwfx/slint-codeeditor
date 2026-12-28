@@ -6,6 +6,7 @@ export component LineNumber inherits Rectangle {
     in property <bool>   active;
     in property <length> row-height: EditorTheme.line-height;
 
+    height: root.row-height;
     preferred-height: root.row-height;
 
     Text {
